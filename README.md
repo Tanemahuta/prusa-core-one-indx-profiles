@@ -8,11 +8,11 @@ These are experimental. I am not taking any responsibilities or provide a guaran
 ## what's in the box
 
 ### filament
-- [Generic PETG for Non-HF nozzles, e.g. 0.25](./filament/Generic PETG @COREONEINDX Non-HF.ini)
-- [Overture TPU95A for HF nozzles](filament/Overture TPU95A @COREONEINDX HF0.4.ini)  
-- [Overture PETG White for HF nozzles](filament/Overture PETG White @COREONEINDX HF0.4.ini)
+- [Generic PETG for Non-HF nozzles, e.g. 0.25](<./filament/Generic PETG @COREONEINDX Non-HF.ini>)
+- [Overture TPU95A for HF nozzles](<./filament/Overture TPU95A @COREONEINDX HF0.4.ini>)
+- [Overture PETG White for HF nozzles](<./filament/Overture PETG White @COREONEINDX HF0.4.ini>)
 ### printer
-- [Printer Profile for 6xHF0.4 and 2x0.25 nozzles](printer/Prusa CORE One INDX 8T 6xHF0.4 nozzle - 2x0,25.ini)
+- [Printer Profile for 6xHF0.4 and 2x0.25 nozzles](<./printer/Prusa CORE One INDX 8T 6xHF0.4 nozzle - 2x0,25.ini>)
 
 ### usage
 Import them through File > Import > Import configuration
